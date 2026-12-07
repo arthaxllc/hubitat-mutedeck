@@ -4,7 +4,7 @@
   "version": "1.0.5",
   "minimumHEVersion": "2.3.0",
   "dateReleased": "2026-06-05",
-  "documentationLink": "https://github.com/popcornhax/hubitat-mutedeck",
+  "documentationLink": "https://github.com/arthaxllc/hubitat-mutedeck",
   "communityLink": "",
   "releaseNotes": "Updated logic for handling mic muting & triggers during active calls",
   "apps": [
@@ -12,7 +12,7 @@
       "id": "b3b7c9a6-7a5b-4b8a-9c6e-6e2f1e2d3c4d",
       "name": "MuteDeck Webhook Receiver",
       "namespace": "popcornhax",
-      "location": "https://raw.githubusercontent.com/popcornhax/hubitat-mutedeck/main/apps/MuteDeckWebhookReceiver.groovy",
+      "location": "https://raw.githubusercontent.com/arthaxllc/hubitat-mutedeck/main/apps/MuteDeckWebhookReceiver.groovy",
       "required": true,
       "oauth": true
     }

@@ -35,7 +35,7 @@
  *  Contact / Support:
  *  ------------------
  *  Issues, questions, or feature requests:
- *    - GitHub: https://github.com/popcornhax/hubitat-mutedeck
+ *    - GitHub: https://github.com/arthaxllc/hubitat-mutedeck
  *
  *  License:
  *  --------
@@ -47,14 +47,14 @@ import groovy.json.JsonSlurper
 
 definition(
     name: "MuteDeck Webhook Receiver",
-    namespace: "popcornhax",
+    namespace: "popcornhax",   // Keep as is: existing installs and HPM match the app by name + namespace.
     author: "You",
     description: "Receives MuteDeck webhook POSTs and updates selected Hubitat devices",
     category: "Convenience",
     oauth: true,
     iconUrl:  "",
     iconX2Url:"",
-    importUrl: "https://raw.githubusercontent.com/popcornhax/hubitat-mutedeck/main/apps/MuteDeckWebhookReceiver.groovy"
+    importUrl: "https://raw.githubusercontent.com/arthaxllc/hubitat-mutedeck/main/apps/MuteDeckWebhookReceiver.groovy"
 )
 
 preferences { page(name: "mainPage") }
